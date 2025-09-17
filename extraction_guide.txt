@@ -1,0 +1,46 @@
+
+# Step-by-Step Data Extraction Guide
+
+## Your PDF Analysis:
+- File: input.pdf (10.3 MB, 28 pages)
+- Type: Scanned document (image-based)
+- Each page contains 1 full-page image
+
+## Extraction Options:
+
+### Option A: Online OCR (Easiest)
+1. Go to Google Drive (drive.google.com)
+2. Upload your input.pdf file
+3. Right-click -> "Open with" -> "Google Docs"
+4. Google will automatically OCR the PDF
+5. Copy the text from Google Docs
+6. Use our parsing script to structure the data
+
+### Option B: Adobe Acrobat Online
+1. Go to acrobat.adobe.com
+2. Use "PDF to Word" or "PDF to Excel" converter
+3. Upload your input.pdf
+4. Download the converted file
+5. Extract the data manually
+
+### Option C: Windows 10/11 Built-in OCR
+1. Open input.pdf in Edge browser
+2. Select text (if OCR is enabled)
+3. Copy and paste into our template
+
+### Option D: Manual Entry (Most Accurate)
+1. Open the Excel template we created: data_entry_template.xlsx
+2. View your PDF side-by-side
+3. Enter data manually (28 pages, estimated 1-2 hours)
+
+## Data Fields to Extract:
+- Date
+- Notice
+- Taxpayer Name  
+- PIN
+- Pre Amount
+- Final Amount
+- Officer
+
+## After Extraction:
+Run our processing script to clean and format the data.

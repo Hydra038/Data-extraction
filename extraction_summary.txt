@@ -1,0 +1,14 @@
+=== PDF DATA EXTRACTION SUMMARY ===
+
+Total pages processed: 5
+Pages with text: 5
+Total records found: 1
+
+Records:
+
+Record 1:
+  Taxpayer Name: MICRO & SMALL TAXPAYERS DEPARTMENT
+  PIN: PIN: P051588547W
+  Notice: RE: NOTICE UNDER SECTION 29 OF THE TAX PROCEDURES ACT,
+  Pre Amount: Less withheld amount 133,488
+  Final Amount: Less withheld amount 54,507
